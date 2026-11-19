@@ -30,12 +30,6 @@ C-Language-Lab-Practice/
 └── README.md
 ```
 
-## 🛠️ Technologies Used
-
-- **Language:** C
-- **Compiler:** GCC
-- **Code Editor:** Visual Studio Code
-
 ## 🎯 Goals
 
 - Learn C programming from the basics.
